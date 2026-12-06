@@ -7,8 +7,12 @@ const APP_INFO = {
   app_id: wx.getAccountInfoSync().miniProgram.appId
 };
 App({
-  towxml: require('/resource/utils/towxml/index'),
+  // towxml: require('/resource/utils/towxml/index'),
   globalData: {
+    logo: {
+      icon: '/resource/images/wiki_book.png',
+      title: 'MC百科站',
+    },
     app_info: {
       version: "2.8.3r",
       privacy_name: "《MC百科站小程序隐私保护指引》",

@@ -13,7 +13,7 @@ Page({
     project_data: {},
     project_changelog_data: [],
     data_ready: false,
-    project_data_article: {},
+    project_data_article: "",
     project_view_type: 0,
     project_changelog_article: [],
     project_changelog_type: [],
@@ -149,15 +149,20 @@ Page({
         'has_project_data': true
       });
       this.setData({
-        'project_data_article': getApp().towxml(this.data.project_data.body, 'markdown', {
-          base: this.data.resource_base_path, // 相对资源的base路径
-          theme: 'dark', // 主题，默认`light`
-          events: { // 为元素绑定的事件方法
-            tap: (e) => {
-              console.info('pages/function_pages/project_learn/project_learn:towxml>>\n', e);
-            }
-          }
-        }),
+        'project_data_article': stripHtmlTags(this.data.project_data.body),
+        // {
+        //   type: 'text',
+        //   data: 
+        // },
+        //getApp().towxml(this.data.project_data.body, 'markdown', {
+        //   base: this.data.resource_base_path, // 相对资源的base路径
+        //   theme: 'dark', // 主题，默认`light`
+        //   events: { // 为元素绑定的事件方法
+        //     tap: (e) => {
+        //       console.info('pages/function_pages/project_learn/project_learn:towxml>>\n', e);
+        //     }
+        //   }
+        //}),
         'data_ready': true
       });
     });
@@ -180,10 +185,14 @@ Page({
         var changelog_article = [];
         var changelog_type = [];
         for (var num = 0; num < res.length; ++num) {
-          changelog_article.push(getApp().towxml(res[num].changelog, 'markdown', {
-            base: this.data.resource_base_path, // 相对资源的base路径
-            theme: 'dark', // 主题，默认`light`
-          }));
+          changelog_article.push(
+            stripHtmlTags(res[num].changelog)
+            // this.data.resource_base_path
+            // getApp().towxml(res[num].changelog, 'markdown', {
+            // base: this.data.resource_base_path, // 相对资源的base路径
+            // theme: 'dark', // 主题，默认`light`
+            // })
+          );
           changelog_type.push(res[num].version_type.charAt(0).toUpperCase());
         };
         this.setData({
@@ -491,4 +500,28 @@ Page({
       'ad_state': false
     });
   }
-})
+});
+
+function stripHtmlTags(markdown) {
+  if (typeof markdown !== 'string' || markdown.length === 0) {
+    return markdown;
+  }
+
+  // 1. 移除 HTML 注释 <!-- ... -->
+  let result = markdown.replace(/<!--[\s\S]*?-->/g, '');
+
+  // 2. 移除 <script> 和 <style> 及其内容（避免残留脚本或样式文本）
+  result = result.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, '');
+
+  // 3. 移除所有 HTML 标签（开标签、闭标签、自闭合标签）
+  //    匹配 < 开头、> 结尾的片段，排除 Markdown 中可能出现的比较运算符场景需谨慎
+  result = result.replace(/<\/?[a-zA-Z][^>]*>/g, '');
+
+  // 4. 移除残留的自闭合标签（如 <br/>、<img ... />）
+  result = result.replace(/<[a-zA-Z][^>]*\/>/g, '');
+
+  // 5. 清理因移除标签后可能留下的多余空行（可选）
+  result = result.replace(/\n{3,}/g, '\n\n');
+
+  return result.trim();
+};

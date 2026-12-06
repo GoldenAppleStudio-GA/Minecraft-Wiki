@@ -48,7 +48,9 @@
             </picker>
           </view>
         </view>
-        <view class="mod_search_config_third_line">
+        <view class="mod_search_config_third_line" style="--td-brand-color: #03DC6C;">
+          <!-- <t-button theme="primary" size="large" style="height: 5vh;width: 36%;" form-type="submit" disabled="{{disabled_search_button}}">搜 索</t-button>
+          <t-button size="large" style="height: 5vh;width: 36%;" form-type="reset">重置条件</t-button> -->
           <button size="mini" type="primary" style="width: 30%;height: 70%;" form-type="submit" disabled="{{disabled_search_button}}">
             搜索
           </button>
@@ -58,7 +60,7 @@
         </view>
       </view>
     </form>
-    <view style="width: 710rpx;margin-top: 1vh;border-radius: 10rpx;overflow: hidden;box-sizing: border-box; margin-bottom: 1.5vh;" wx:if="{{ad_state == true && search_resource_list.length != 0}}">
+    <view style="width: 700rpx;margin-top: 1vh;border-radius: 10rpx;overflow: hidden;box-sizing: border-box; margin-bottom: 1.5vh;" wx:if="{{ad_state == true && search_resource_list.length != 0}}">
       <ad-custom unit-id="adunit-ab84489274445127" bindclose="ad_close" bindload="ad_load" binderror="ad_error">
       </ad-custom>
     </view>
@@ -108,6 +110,7 @@
     <view wx:if="{{search_resource_list.length == 0}}" class="no_data_block">
       -- 暂无数据 --
     </view>
-    <view class="bottom_text" wx:if="{{search_resource_list.length != 0}}">刷到基岩了~</view>
+    <!-- <view class="bottom_text" wx:if="{{search_resource_list.length != 0}}">刷到基岩了~</view> -->
+    <t-footer logo="{{app.globalData.logo}}" style="margin-top: 1vh;margin-bottom: 1vh;" />
   </view>
 </view>

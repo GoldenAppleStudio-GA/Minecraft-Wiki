@@ -1,7 +1,5 @@
 {
-  "usingComponents": {
-    "towxml": "/resource/utils/towxml/towxml"
-  },
-    "componentFramework": "glass-easel",
-    "glassEaselWebview": true
+  "usingComponents": {},
+  "componentFramework": "glass-easel",
+  "glassEaselWebview": true
 }

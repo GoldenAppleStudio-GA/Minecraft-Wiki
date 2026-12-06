@@ -39,7 +39,7 @@
           <image src="/resource/images/next_icon_FFFFFF_px.png" class="next_icon"></image>
         </view>
       </view>
-      <view style="width: 710rpx;margin-top: 1vh;border-radius: 10rpx;overflow: hidden;box-sizing: border-box;" wx:if="{{ad_state == true}}">
+      <view style="width: 700rpx;margin-top: 1vh;border-radius: 10rpx;overflow: hidden;box-sizing: border-box;" wx:if="{{ad_state == true}}">
         <ad-custom unit-id="adunit-18fef1a6e0ec8a3e" bindclose="ad_close" bindload="ad_load" binderror="ad_error">
         </ad-custom>
       </view>
@@ -195,6 +195,8 @@
         </view>
       </view>
     </view>
-    <view class="bottom_text">刷到基岩了~</view>
+    <!-- <view class="bottom_text">刷到基岩了~</view> -->
+    <!-- <t-footer logo="{{app.globalData.logo}}" style="position: fixed;bottom: 1vh;" /> -->
   </view>
 </view>
+<t-footer logo="{{app.globalData.logo}}" style="margin-top: 1vh;margin-bottom: 1vh;" />

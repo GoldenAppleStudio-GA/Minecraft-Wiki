@@ -1,1 +1,0 @@
-getApp().globalData.RealtimeLog.warn("_packageB_:分包加载");
