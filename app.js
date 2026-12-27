@@ -1,16 +1,20 @@
 // app.js
 const APP_INFO = {
-  version: "2.8.3r",
+  version: "3.1.1r",
   privacy_name: "《MC百科站小程序隐私保护指引》",
   online_version: wx.getAccountInfoSync().miniProgram.version,
   type: wx.getAccountInfoSync().miniProgram.envVersion,
   app_id: wx.getAccountInfoSync().miniProgram.appId
 };
 App({
-  towxml: require('/resource/utils/towxml/index'),
+  // towxml: require('/resource/utils/towxml/index'),
   globalData: {
+    logo: {
+      icon: '/resource/images/wiki_book.png',
+      title: 'MC百科站',
+    },
     app_info: {
-      version: "2.8.3r",
+      version: "3.1.1r",
       privacy_name: "《MC百科站小程序隐私保护指引》",
       online_version: wx.getAccountInfoSync().miniProgram.version,
       type: wx.getAccountInfoSync().miniProgram.envVersion,

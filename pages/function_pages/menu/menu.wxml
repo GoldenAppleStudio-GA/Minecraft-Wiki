@@ -1537,3 +1537,4 @@
   <ad-custom unit-id="adunit-f1959d95cfda3c63" bindclose="ad_close" bindload="ad_load" binderror="ad_error">
   </ad-custom>
 </view>
+<t-footer logo="{{app.globalData.logo}}" style="margin-top: 1vh;margin-bottom: 1vh;" />

@@ -1,0 +1,1 @@
+const props={disabled:{type:Boolean},fullSwipe:{type:Boolean,value:!1},left:{type:Array},opened:{type:null,value:!1},right:{type:Array}};export default props;
