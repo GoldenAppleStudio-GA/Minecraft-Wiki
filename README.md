@@ -1,6 +1,6 @@
 ---
 # Minecraft-Wiki
 ## A wechat miniprogram project.
-## version:2.8.3r
-## update:2026.10.6-2
+## version:3.1.1r
+## update:2026.12.27-1
 ---

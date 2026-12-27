@@ -15,11 +15,25 @@
     "miniprogram": {
       "list": [
         {
+          "name": "pages/function_pages/project_learn/project_learn",
+          "pathName": "pages/function_pages/project_learn/project_learn",
+          "query": "project_id=AANobbMI",
+          "scene": null,
+          "launchMode": "default"
+        },
+        {
+          "name": "pages/function_pages/project_learn/project_learn",
+          "pathName": "pages/function_pages/project_learn/project_learn",
+          "query": "project_id=l9m9tuPN",
+          "launchMode": "default",
+          "scene": null
+        },
+        {
           "name": "packages\\packageB\\pages\\id_6\\id_6",
           "pathName": "packages/packageF/pages/id_16/id_16",
           "query": "",
-          "scene": null,
-          "launchMode": "default"
+          "launchMode": "default",
+          "scene": null
         },
         {
           "name": "pages/index/index",

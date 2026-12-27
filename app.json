@@ -9,12 +9,11 @@
     "pages/function_pages/project_learn/project_learn"
   ],
   "entryPagePath": "pages/privacy/privacy",
-  "style": "v2",
   "renderer": "webview",
   "sitemapLocation": "sitemap.json",
   "lazyCodeLoading": "requiredComponents",
   "resizable": false,
-  "usingComponents": {},
+  "style": "v2",
   "window": {
     "navigationStyle": "custom"
   },
@@ -51,60 +50,25 @@
   },
   "subPackages": [
     {
-      "root": "packages/packageA",
-      "name": "packageA",
+      "root": "packages/wiki_pages",
+      "name": "wiki_pages",
       "entry": "entry.js",
       "pages": [
         "pages/id_0/id_0",
         "pages/id_1/id_1",
-        "pages/id_2/id_2"
-      ]
-    },
-    {
-      "root": "packages/packageB",
-      "name": "packageB",
-      "entry": "entry.js",
-      "pages": [
+        "pages/id_2/id_2",
         "pages/id_3/id_3",
         "pages/id_4/id_4",
-        "pages/id_5/id_5"
-      ]
-    },
-    {
-      "root": "packages/packageC",
-      "entry": "entry.js",
-      "name": "packageC",
-      "pages": [
+        "pages/id_5/id_5",
         "pages/id_6/id_6",
         "pages/id_7/id_7",
-        "pages/id_8/id_8"
-      ]
-    },
-    {
-      "root": "packages/packageD",
-      "entry": "entry.js",
-      "name": "packageD",
-      "pages": [
+        "pages/id_8/id_8",
         "pages/id_9/id_9",
         "pages/id_10/id_10",
-        "pages/id_11/id_11"
-      ]
-    },
-    {
-      "root": "packages/packageE",
-      "entry": "entry.js",
-      "name": "packageE",
-      "pages": [
+        "pages/id_11/id_11",
         "pages/id_12/id_12",
         "pages/id_13/id_13",
-        "pages/id_14/id_14"
-      ]
-    },
-    {
-      "root": "packages/packageF",
-      "entry": "entry.js",
-      "name": "packageF",
-      "pages": [
+        "pages/id_14/id_14",
         "pages/id_15/id_15",
         "pages/id_16/id_16"
       ]
@@ -114,17 +78,7 @@
     "pages/privacy/privacy": {
       "network": "all",
       "packages": [
-        "packageA",
-        "packageB",
-        "packageC"
-      ]
-    },
-    "pages/index/index": {
-      "network": "all",
-      "packages": [
-        "packageD",
-        "packageE",
-        "packageF"
+        "wiki_pages"
       ]
     }
   },
@@ -136,5 +90,93 @@
   },
   "componentFramework": "glass-easel",
   "glassEaselWebview": true,
-  "defaultLanguage":"en"
+  "defaultLanguage": "en",
+  "usingComponents": {
+    "t-config-provider": "tdesign-miniprogram/config-provider/config-provider",
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-divider": "tdesign-miniprogram/divider/divider",
+    "t-fab": "tdesign-miniprogram/fab/fab",
+    "t-icon": "tdesign-miniprogram/icon/icon",
+    "t-row": "tdesign-miniprogram/row/row",
+    "t-col": "tdesign-miniprogram/col/col",
+    "t-link": "tdesign-miniprogram/link/link",
+    "t-paragraph": "tdesign-miniprogram/paragraph/paragraph",
+    "t-text": "tdesign-miniprogram/text/text",
+    "t-title": "tdesign-miniprogram/title/title",
+    "t-back-top": "tdesign-miniprogram/back-top/back-top",
+    "t-drawer": "tdesign-miniprogram/drawer/drawer",
+    "t-indexes": "tdesign-miniprogram/indexes/indexes",
+    "t-indexes-anchor": "tdesign-miniprogram/indexes-anchor/indexes-anchor",
+    "t-navbar": "tdesign-miniprogram/navbar/navbar",
+    "t-side-bar": "tdesign-miniprogram/side-bar/side-bar",
+    "t-side-bar-item": "tdesign-miniprogram/side-bar-item/side-bar-item",
+    "t-steps": "tdesign-miniprogram/steps/steps",
+    "t-step-item": "tdesign-miniprogram/step-item/step-item",
+    "t-tab-bar": "tdesign-miniprogram/tab-bar/tab-bar",
+    "t-tab-bar-item": "tdesign-miniprogram/tab-bar-item/tab-bar-item",
+    "t-tabs": "tdesign-miniprogram/tabs/tabs",
+    "t-tab-panel": "tdesign-miniprogram/tab-panel/tab-panel",
+    "t-calendar": "tdesign-miniprogram/calendar/calendar",
+    "t-cascader": "tdesign-miniprogram/cascader/cascader",
+    "t-checkbox": "tdesign-miniprogram/checkbox/checkbox",
+    "t-checkbox-group": "tdesign-miniprogram/checkbox-group/checkbox-group",
+    "t-color-picker": "tdesign-miniprogram/color-picker/color-picker",
+    "t-date-time-picker": "tdesign-miniprogram/date-time-picker/date-time-picker",
+    "t-form": "tdesign-miniprogram/form/form",
+    "t-form-item": "tdesign-miniprogram/form-item/form-item",
+    "t-input": "tdesign-miniprogram/input/input",
+    "t-picker": "tdesign-miniprogram/picker/picker",
+    "t-picker-item": "tdesign-miniprogram/picker-item/picker-item",
+    "t-radio": "tdesign-miniprogram/radio/radio",
+    "t-radio-group": "tdesign-miniprogram/radio-group/radio-group",
+    "t-search": "tdesign-miniprogram/search/search",
+    "t-slider": "tdesign-miniprogram/slider/slider",
+    "t-stepper": "tdesign-miniprogram/stepper/stepper",
+    "t-switch": "tdesign-miniprogram/switch/switch",
+    "t-textarea": "tdesign-miniprogram/textarea/textarea",
+    "t-tree-select": "tdesign-miniprogram/tree-select/tree-select",
+    "t-upload": "tdesign-miniprogram/upload/upload",
+    "t-avatar": "tdesign-miniprogram/avatar/avatar",
+    "t-avatar-group": "tdesign-miniprogram/avatar-group/avatar-group",
+    "t-badge": "tdesign-miniprogram/badge/badge",
+    "t-cell": "tdesign-miniprogram/cell/cell",
+    "t-cell-group": "tdesign-miniprogram/cell-group/cell-group",
+    "t-collapse": "tdesign-miniprogram/collapse/collapse",
+    "t-collapse-panel": "tdesign-miniprogram/collapse-panel/collapse-panel",
+    "t-count-down": "tdesign-miniprogram/count-down/count-down",
+    "t-empty": "tdesign-miniprogram/empty/empty",
+    "t-footer": "tdesign-miniprogram/footer/footer",
+    "t-grid": "tdesign-miniprogram/grid/grid",
+    "t-grid-item": "tdesign-miniprogram/grid-item/grid-item",
+    "t-image": "tdesign-miniprogram/image/image",
+    "t-image-viewer": "tdesign-miniprogram/image-viewer/image-viewer",
+    "t-progress": "tdesign-miniprogram/progress/progress",
+    "t-qrcode": "tdesign-miniprogram/qrcode/qrcode",
+    "t-result": "tdesign-miniprogram/result/result",
+    "t-segmented": "tdesign-miniprogram/segmented/segmented",
+    "t-skeleton": "tdesign-miniprogram/skeleton/skeleton",
+    "t-sticky": "tdesign-miniprogram/sticky/sticky",
+    "t-swiper": "tdesign-miniprogram/swiper/swiper",
+    "t-swiper-nav": "tdesign-miniprogram/swiper-nav/swiper-nav",
+    "t-table": "tdesign-miniprogram/table/table",
+    "t-tag": "tdesign-miniprogram/tag/tag",
+    "t-check-tag": "tdesign-miniprogram/check-tag/check-tag",
+    "t-watermark": "tdesign-miniprogram/watermark/watermark",
+    "t-action-sheet": "tdesign-miniprogram/action-sheet/action-sheet",
+    "t-dialog": "tdesign-miniprogram/dialog/dialog",
+    "t-dropdown-menu": "tdesign-miniprogram/dropdown-menu/dropdown-menu",
+    "t-dropdown-item": "tdesign-miniprogram/dropdown-item/dropdown-item",
+    "t-guide": "tdesign-miniprogram/guide/guide",
+    "t-loading": "tdesign-miniprogram/loading/loading",
+    "t-message": "tdesign-miniprogram/message/message",
+    "t-notice-bar": "tdesign-miniprogram/notice-bar/notice-bar",
+    "t-overlay": "tdesign-miniprogram/overlay/overlay",
+    "t-popover": "tdesign-miniprogram/popover/popover",
+    "t-popup": "tdesign-miniprogram/popup/popup",
+    "t-pull-down-refresh": "tdesign-miniprogram/pull-down-refresh/pull-down-refresh",
+    "t-swipe-cell": "tdesign-miniprogram/swipe-cell/swipe-cell",
+    "t-toast": "tdesign-miniprogram/toast/toast",
+    "t-chat-markdown": "tdesign-miniprogram/chat-markdown/chat-markdown",
+    "t-chat-content": "tdesign-miniprogram/chat-content/chat-content"
+  }
 }

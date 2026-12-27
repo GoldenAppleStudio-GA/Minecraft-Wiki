@@ -5,7 +5,8 @@ Page({
    * 页面的初始数据
    */
   data: {
-    app: getApp()
+    app: getApp(),
+    ad_state:true
   },
   contact(event) {
     getApp().globalData.RealtimeLog.warn("pages/more/more:用户进入客服会话", event);
@@ -52,5 +53,20 @@ Page({
    */
   onUnload() {
 
+  },
+  ad_close() {
+    this.setData({
+      'ad_state': false
+    });
+  },
+  ad_load() {
+    this.setData({
+      'ad_state': true
+    });
+  },
+  ad_error() {
+    this.setData({
+      'ad_state': false
+    });
   }
 })

@@ -1,0 +1,13 @@
+{
+  "name": "mc-wiki-goldenapple",
+  "version": "2.8.3",
+  "type": "module",
+  "main": "./app.js",
+  "author": "GoldenApple Studio",
+  "dependencies": {
+    "tdesign-miniprogram": "^1.17.0"
+  },
+  "bundleDependencies": [
+    "tdesign-miniprogram"
+  ]
+}

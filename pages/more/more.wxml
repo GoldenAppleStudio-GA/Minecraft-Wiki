@@ -58,10 +58,36 @@
           更新日期
         </view>
         <view style="color: #ffffff;font-size: small;">
-          2026.10.6
+          2026.12.27
         </view>
       </view>
     </view>
+    <view class="description_block">
+      <view class="description_tittle">
+        更新日志-3.1.1r
+      </view>
+      <view style="display: flex;justify-content: center;align-items: center;width: 97%;height: auto;">
+        <view style="color: #ffffff; font-size: smaller; padding-bottom: 16px;box-sizing: border-box;padding-left: 16px;padding-right: 16px;margin-bottom: 16px;width: 100%;">
+          引入tdesign组件库.
+        </view>
+      </view>
+      <view style="display: flex;justify-content: center;align-items: center;width: 97%;height: auto;">
+        <view style="color: #ffffff; font-size: smaller;  padding-bottom: 16px;box-sizing: border-box;padding-left: 16px;padding-right: 16px;margin-bottom: 16px;width: 100%;">
+          采用t-chat-markdown组件作为markdown渲染器.
+        </view>
+      </view>
+      <view style="display: flex;justify-content: center;align-items: center;width: 97%;height: auto;">
+        <view style="color: #ffffff; font-size: smaller;border-bottom: solid 1px #34363C; padding-bottom: 16px;box-sizing: border-box;padding-left: 16px;padding-right: 16px;margin-bottom: 16px;width: 100%;">
+          优化了百科页面的加载速度.
+        </view>
+      </view>
+      <view style="display: flex;justify-content: center;align-items: center;width: 97%;height: auto;">
+        <view style="color: #ffffff; font-size: smaller; padding-bottom: 16px;box-sizing: border-box;padding-left: 16px;padding-right: 16px;margin-bottom: 16px;width: 100%;">
+          更新规划:在3.0.0r版本将全面迁移至tdesign组件库.
+        </view>
+      </view>
+    </view>
+
     <view class="description_block">
       <view class="description_tittle">
         反馈
@@ -136,6 +162,11 @@
         </view>
       </view>
     </view>
-    <view class="bottom_text">刷到基岩了~</view>
+    <!-- <view class="bottom_text">刷到基岩了~</view> -->
   </view>
 </view>
+<view style="width: 700rpx;margin-top: 1vh;border-radius: 10rpx;overflow: hidden;box-sizing: border-box;margin-bottom: 1.5vh;" wx:if="{{ad_state == true}}">
+  <ad-custom unit-id="adunit-d85f5a070e76dfed" bindclose="ad_close" bindload="ad_load" binderror="ad_error">
+  </ad-custom>
+</view>
+<t-footer logo="{{app.globalData.logo}}" style="margin-top: 1vh;margin-bottom: 1vh;" />
